@@ -1,2 +1,10 @@
-# Command Usage:
+### Command Usage:
++ `gplay-scraper all` dump all google player apps
++ `gplay-scraper latest` dump the latest google player apps since last script run
++ `gplay-scraper latest --days=3` dump the latest google player apps since 3 days(the mount can change as you want)
+
 ![](http://freelauncher.oss-us-east-1.aliyuncs.com/gplayer-1.png)
+### Running Output:
+![](http://freelauncher.oss-us-east-1.aliyuncs.com/gplayer-2.png)
+### Output sample:
+![](http://freelauncher.oss-us-east-1.aliyuncs.com/gplayer-2.png)
