@@ -10,5 +10,4 @@
 ![](http://freelauncher.oss-us-east-1.aliyuncs.com/gplayer-3.png)
 
 ### Linux bin file
-[Download](http://freelauncher.oss-us-east-1.aliyuncs.com/gplay-scraper)
-You can test this, and I will give you the source code want you really need this.
+If you want, I still can give the build bin file to run as preview.
