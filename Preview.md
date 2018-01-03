@@ -8,3 +8,6 @@
 ![](http://freelauncher.oss-us-east-1.aliyuncs.com/gplayer-2.png)
 ### Output Excel File sample:
 ![](http://freelauncher.oss-us-east-1.aliyuncs.com/gplayer-3.png)
+
+### Linux bin file
+[Download](http://freelauncher.oss-us-east-1.aliyuncs.com/gplay-scraper)
